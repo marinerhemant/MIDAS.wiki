@@ -6,3 +6,27 @@ MIDAS has hard-coded paths, requiring it to be installed in the ${USER.HOME}/opt
 `(mkdir opt;) cd ~/opt`
 
 `git clone https://github.com/marinerhemant/MIDAS.git`
+
+`cd MIDAS/FF_HEDM`
+
+`make MACHINE_NAME`
+
+`cd ../NF_HEDM`
+
+`make MACHINE_NAME`
+
+**_MACHINE_NAME_** can be __local__ or one of the servers in the following list:
+
+**orthros**: Settings for APS Sector 1 nodes.
+
+**lcrc_cloud**
+
+**nersc**
+
+**lanl**
+
+**lcrc**
+
+**stampede**
+
+**notchpeak**
