@@ -15,6 +15,10 @@ MIDAS has hard-coded paths, requiring it to be installed in the `${USER.HOME}/op
 
 `make MACHINE_NAME`
 
+`cd ../TOMO`
+
+`make all`
+
 **_MACHINE_NAME_** can be __local__ or one of the servers in the following list:
 
 **orthros**: Settings for APS Sector 1 nodes.
