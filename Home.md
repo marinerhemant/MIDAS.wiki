@@ -19,18 +19,8 @@ MIDAS has hard-coded paths, requiring it to be installed in the `${USER.HOME}/op
 
 `make all`
 
-**_MACHINE_NAME_** can be __local__ or one of the servers in the following list:
+**_MACHINE_NAME_** can be __local__ or one of the servers.
 
-**orthros**: Settings for APS Sector 1 nodes.
+# Execution
 
-**lcrc_cloud**
-
-**nersc**
-
-**lanl**
-
-**lcrc**
-
-**stampede**
-
-**notchpeak**
+FF Stitching manual: https://docs.google.com/document/d/1HIOPRtc-_J9Yxi8kHWn5cmDVWpN4WXLSjnbWYkAx90Y/edit?usp=sharing
