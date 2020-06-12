@@ -25,4 +25,6 @@ MIDAS has hard-coded paths, requiring it to be installed in the `${USER.HOME}/op
 
 FF Stitching manual: https://docs.google.com/document/d/1HIOPRtc-_J9Yxi8kHWn5cmDVWpN4WXLSjnbWYkAx90Y/edit?usp=sharing
 
+FF GrainTracking manual: https://docs.google.com/document/d/1JTPqxML0ReeFXcyuHeygIErdhC6Cfj-9tgBkoh39MfI/edit?usp=sharing
+
 NF manual: https://docs.google.com/document/d/1zAYMxbHKg3H1SN5o7Zkhzp2MfVV-8CChgYF0NLTOISg/edit?usp=sharing
