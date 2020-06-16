@@ -30,3 +30,5 @@ FF GrainTracking manual: https://docs.google.com/document/d/1JTPqxML0ReeFXcyuHey
 NF manual: https://docs.google.com/document/d/1zAYMxbHKg3H1SN5o7Zkhzp2MfVV-8CChgYF0NLTOISg/edit?usp=sharing
 
 **FF DL Trial**: Once MIDAS is installed in ~/opt/MIDAS using (local), ~/opt/MIDAS/utils/DL2FF.py code can be used to run an example analysis. Only variables are peaksFN, paramFile and nCPUs to use.
+
+**Find missing grains FF-seeding for NF** https://docs.google.com/document/d/1PKeW8sVJ7TzJ5JPJNRQ67MpMVxtp-B2G7MCIlF_IwhU/edit?usp=sharing
