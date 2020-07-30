@@ -34,3 +34,5 @@ MIDAS has hard-coded paths, requiring it to be installed in the `${USER.HOME}/op
 **Find missing grains FF-seeding for NF**: [Seeding](https://docs.google.com/document/d/1PKeW8sVJ7TzJ5JPJNRQ67MpMVxtp-B2G7MCIlF_IwhU/edit?usp=sharing)
 
 **HDF files generation**: [HDF](https://docs.google.com/document/d/12-6uqauvKnBepWdgT0q3qE0h9x8PNuavHHpfEQo4mI4/edit?usp=sharing)
+
+**FF Integration Manual**: [WAXS-Integration](https://docs.google.com/document/d/1Vq5K6FDbTnhRYlUZ0QARLsdN60ms-AXjdAWinf2PyRw/edit?usp=sharing)
