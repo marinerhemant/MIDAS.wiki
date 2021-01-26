@@ -23,6 +23,14 @@ MIDAS has hard-coded paths, requiring it to be installed in the `${USER.HOME}/op
 
 # Execution
 
+**TEST FF**: Go to the `~/opt/MIDAS/FF_HEDM/Example' folder and first generate a simulated data. To do this (minimum RAM size 20 GB) using the following command:
+
+`~/opt/MIDAS/FF_HEDM/bin/ForwardSimulation PS_FF_forward.txt'
+
+Then run the reconstruction using the following command:
+
+`~/.MIDAS/MIDAS_V5_FarField_Layers PS_analysis.txt 1 1 1 8 orthrosextra sdf'
+
 **FF Stitching manual**: [FF-HEDM including stitching](https://docs.google.com/document/d/1HIOPRtc-_J9Yxi8kHWn5cmDVWpN4WXLSjnbWYkAx90Y/edit?usp=sharing)
 
 **FF GrainTracking manual**: [FF-Tracking](https://docs.google.com/document/d/1JTPqxML0ReeFXcyuHeygIErdhC6Cfj-9tgBkoh39MfI/edit?usp=sharing)
