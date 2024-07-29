@@ -19,6 +19,8 @@ MIDAS has hard-coded paths, requiring it to be installed in the `${USER.HOME}/op
 
 `make all`
 
+In case it hangs during compilation of external libraries, run `make clean` and then try `make local` again.
+
 # Execution
 
 **TEST FF**: Go to the `~/opt/MIDAS/FF_HEDM/Example` folder and first generate a simulated data. To do this (minimum RAM size 20 GB) using the following command:
