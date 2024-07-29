@@ -27,6 +27,8 @@ In case it hangs during compilation of external libraries, run `make clean` and 
 
 `~/opt/MIDAS/FF_HEDM/bin/ForwardSimulationCompressed Parameters.txt`
 
+In case of missing libraries error, run `source ~/.MIDAS/paths` to locate the libraries.
+
 Then generate the input file required to run a reconstruction using the following command:
 
 `python ~/opt/MIDAS/utils/ffGenerateZip.py -resultFolder . -paramFN Parameters.txt -dataFN Au_FF_000001_pf_scanNr_0.zip`
