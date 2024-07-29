@@ -19,8 +19,6 @@ MIDAS has hard-coded paths, requiring it to be installed in the `${USER.HOME}/op
 
 `make all`
 
-**_MACHINE_NAME_** can be __local__ or one of the servers.
-
 # Execution
 
 **TEST FF**: Go to the `~/opt/MIDAS/FF_HEDM/Example' folder and first generate a simulated data. To do this (minimum RAM size 20 GB) using the following command:
