@@ -23,17 +23,17 @@ MIDAS has hard-coded paths, requiring it to be installed in the `${USER.HOME}/op
 
 **TEST FF**: Go to the `~/opt/MIDAS/FF_HEDM/Example' folder and first generate a simulated data. To do this (minimum RAM size 20 GB) using the following command:
 
-`~/opt/MIDAS/FF_HEDM/bin/ForwardSimulationCompressed Parameters.txt'
+`~/opt/MIDAS/FF_HEDM/bin/ForwardSimulationCompressed Parameters.txt`
 
 Then generate the input file required to run a reconstruction using the following command:
 
-`python ~/opt/MIDAS/utils/ffGenerateZip.py -resultFolder . -paramFN Parameters.txt -dataFN Au_FF_000001_pf_scanNr_0.zip'
+`python ~/opt/MIDAS/utils/ffGenerateZip.py -resultFolder . -paramFN Parameters.txt -dataFN Au_FF_000001_pf_scanNr_0.zip`
 
 Then run the reconstruction using the following command:
 
-`python ~/opt/MIDAS/FF_HEDM/v7/ff_MIDAS.py -dataFN Au_FF_000001_pf_scanNr_0.zip.analysis.MIDAS.zip -nCPUs 50 -convertFiles 0'
+`python ~/opt/MIDAS/FF_HEDM/v7/ff_MIDAS.py -dataFN Au_FF_000001_pf_scanNr_0.zip.analysis.MIDAS.zip -nCPUs 50 -convertFiles 0`
 
-Use as many CPU cores as you want. This will run locally and save the results in a subfolder named **LayerNr_1**. You can compare your results to example results in `~/opt/MIDAS/FF_HEDM/Example/GrainsReconstructed.csv'
+Use as many CPU cores as you want. This will run locally and save the results in a subfolder named **LayerNr_1**. You can compare your results to example results in `~/opt/MIDAS/FF_HEDM/Example/GrainsReconstructed.csv`
 
 **FF Stitching manual**: [FF-HEDM including stitching](https://docs.google.com/document/d/1HIOPRtc-_J9Yxi8kHWn5cmDVWpN4WXLSjnbWYkAx90Y/edit?usp=sharing)
 
