@@ -9,6 +9,8 @@ MIDAS has hard-coded paths, requiring it to be installed in the `${USER.HOME}/op
 
 `cd MIDAS/FF_HEDM`
 
+`pip install -r requirements.txt`
+
 `make local`
 
 `cd ../NF_HEDM`
