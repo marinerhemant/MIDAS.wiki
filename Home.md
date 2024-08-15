@@ -46,6 +46,9 @@ Then run the reconstruction using the following command:
 
 Use as many CPU cores as you want. This will run locally and save the results in a subfolder named **LayerNr_1**. You can compare your results to example results in `~/opt/MIDAS/FF_HEDM/Example/GrainsReconstructed.csv`
 
+
+***The following might not work!!!***
+
 **FF Stitching manual**: [FF-HEDM including stitching](https://docs.google.com/document/d/1HIOPRtc-_J9Yxi8kHWn5cmDVWpN4WXLSjnbWYkAx90Y/edit?usp=sharing)
 
 **FF GrainTracking manual**: [FF-Tracking](https://docs.google.com/document/d/1JTPqxML0ReeFXcyuHeygIErdhC6Cfj-9tgBkoh39MfI/edit?usp=sharing)
