@@ -15,3 +15,7 @@ To get BREW:
 `./brew install wget gcc libomp`
 
 This might take quite long because of some libraries, but it doesn't need SUDO!
+
+### Extra Extra
+
+Install [Anaconda](https://www.anaconda.com/download/success) to get other dependencies such as **ar** or **zip**.
