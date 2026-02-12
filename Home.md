@@ -1,5 +1,8 @@
 # Welcome to the MIDAS wiki!
 
+This is all deprecated. Go to the MIDAS homepage and manuals directory to see latest manuals etc.
+
+
 MIDAS allows for reduction of Near-Field and Far-Field High Energy Diffraction Data to obtain microstructural information. MIDAS can be run both locally and on a HPC server. All required packages are downloaded automatically during installation.
 # Installation
 
